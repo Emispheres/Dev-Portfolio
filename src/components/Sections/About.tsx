@@ -21,7 +21,7 @@ const About: FC = memo(() => {
         {/* En-tête : badge de profil et titre principal */}
         <header className={`text-center ${titleAnim}`} ref={titleRef}>
            <div className="mb-3 inline-flex items-center text-xs font-bold uppercase tracking-[0.18em] text-blue-600 gap-x-2 rounded-full border border-white-200 bg-white px-4 py-1.5 shadow-sm">
-            <span aria-hidden="true" className="h-2 w-2 rounded-full bg-red-600 animate-blink"  />
+            <span aria-hidden="true" className="h-2 w-2 rounded-full bg-green-600/80 animate-blink mt-[1px]"  />
             Mon profil
           </div> 
           <h2 className="text-4xl font-bold tracking-tight text-slate-950 sm:text-5xl" style={{fontFamily: '"Noto SD 500", Arial, sans-serif'}}>

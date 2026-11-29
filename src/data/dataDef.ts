@@ -85,6 +85,16 @@ export interface SkillGroup {
 }
 
 /**
+ * Bouton affiché sous un projet du portfolio.
+ * Renseigner `url` (ouvre un lien) ou `videoUrl` (ouvre une vidéo).
+ */
+export interface PortfolioButton {
+  label: string;
+  url?: string;
+  videoUrl?: string;
+}
+
+/**
  * Portfolio section
  */
 export interface PortfolioItem {
@@ -92,9 +102,8 @@ export interface PortfolioItem {
   description: string;
   shortDescription: string;
   stack: string[];
-  url: string;
   image: string | StaticImageData;
-  videoUrl?: string;
+  buttons?: PortfolioButton[]; // facultatif : sans `buttons`, le projet n'a aucun bouton
 }
 
 /**

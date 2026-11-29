@@ -7,6 +7,11 @@ import porfolioImage2 from '../images/portfolio/WhatSonV2.PNG';
 import porfolioImage4 from '../images/portfolio/DevPortfolio.png';
 import porfolioImage5 from '../images/portfolio/Ron.jpg';
 import porfolioImage6 from '../images/portfolio/Meteo.PNG';
+import porfolioImageRecettes from '../images/portfolio/NosRecettes.jpg';
+// TODO : remplacer ces images temporaires par de vraies captures d'écran
+import porfolioImageKidGames from '../images/portfolio/KidGames.png';
+import porfolioImageEcole from '../images/portfolio/portfolio-7.jpg';
+import porfolioImageBanque from '../images/portfolio/portfolio-9.jpg';
 /*import porfolioImage6 from '../images/portfolio/portfolio-6.jpg';
 import porfolioImage7 from '../images/portfolio/portfolio-7.jpg';
 import porfolioImage8 from '../images/portfolio/portfolio-8.jpg';
@@ -214,16 +219,32 @@ export const skills: SkillGroup[] = [
  */
 export const portfolioItems: PortfolioItem[] = [
   {
-    title: `API Meteo`,
-    shortDescription: 'Site web fait pour consulter la météo partout en france. Ainsi que la fête et les Saints du jour.',
-    stack: ['2026 | Formation', 'HTML', 'CSS', 'JavaScript',],
-    description: `- Intégration de l'API Open-Meteo pour récupérer les données météorologiques en temps réel. 
-    Intégration de l'API Calendrier pour récupérer les fêtes et saints du jour.
-- Projet individuel 
-- Page de contact avec formulaire de contact 
-- JavaScript vanilla`,
-    url: 'https://emispheres.github.io/SiteMeteo/',
-    image: porfolioImage6,
+    title: 'Robot Fouineur',
+    shortDescription: 'Robot autonome de récupération de données environnementales. Le but de ce projet était de concevoir un robot contrôler par application mobile, capable de se déplacer de manière autonome dans des environnements inaccessible tout en collectant des données sur la température et l\'humidité ambiantes à l\'aide de capteurs et d\'une caméra intégrés.',
+    stack: ['2018 | Formation', 'Arduino', 'C++', 'Capteurs Température/Humidité', 'Communication Bluetooth', 'Mit App inventor'],
+    description: `- Projet Arduino de récupération et traitement de données environnementales
+- Robot autonome équipé de capteurs de température et d'humidité
+- Transmission des données du robot Arduino vers application mobile
+- Traitement et stockage des données captées
+- Interface de visualisation des mesures en temps réel
+- Caméra embarquée pour navigation autonome
+- Démonstration vidéo de l'application complète disponible
+- Intégration de données capteurs
+- Travail en équipe`,
+    buttons: [{label: 'Voir la démo', videoUrl: '/video/video-demo.mp4'}],
+    image: porfolioImage5,
+  },
+  {
+    title: `What's On`,
+    shortDescription: 'Application web mobile centralisant des informations utiles pour étudiants du DUT de Blagnac.',
+    stack: ['2019 | Formation', 'HTML', 'CSS', 'JavaScript', 'Font Awesome', 'API REST',],
+    description: `- Météo, horaires tram T1, agenda événements
+- Projet collaboratif en gestion de projet
+- Mode sombre avec détection préférences système (variables CSS)
+- Intégration Open-Meteo (HTTPS, temps réel)
+- JavaScript vanilla avec navigation fluide`,
+    buttons: [{label: 'Voir le site', url: 'https://emispheres.github.io/Whatson/'}],
+    image: porfolioImage2,
   },
   {
     title: 'TRS FabLab',
@@ -237,22 +258,9 @@ export const portfolioItems: PortfolioItem[] = [
 - Rédaction de cahier des charges et création de maquettes
 - Travail en équipe
 - Projet Agile avec gestion des tâches avec TimePerformance`,
-    url: 'https://emispheres.github.io/TRS-FabLab/',
+    buttons: [{label: 'Voir le site', url: 'https://emispheres.github.io/TRS-FabLab/'}],
     image: porfolioImage1,
   },
-  {
-    title: `What's On`,
-    shortDescription: 'Application web mobile centralisant des informations utiles pour étudiants du DUT de Blagnac.',
-    stack: ['2019 | Formation', 'HTML', 'CSS', 'JavaScript', 'Font Awesome', 'API REST',],
-    description: `- Météo, horaires tram T1, agenda événements
-- Projet collaboratif en gestion de projet
-- Mode sombre avec détection préférences système (variables CSS)
-- Intégration Open-Meteo (HTTPS, temps réel)
-- JavaScript vanilla avec navigation fluide`,
-    url: 'https://emispheres.github.io/Whatson/',
-    image: porfolioImage2,
-  },
-
   {
     title: 'Mon Portfolio',
     shortDescription: 'Site sur lequel vous êtes actuellement ! 😊',
@@ -263,25 +271,80 @@ export const portfolioItems: PortfolioItem[] = [
 - Intégration de GraphQL pour l'affichage des projets
 - Section de contact fonctionnelle
 - Mise en avant des compétences techniques en frontend`,
-    url: 'https://github.com/Emispheres/Dev-Portfolio',
     image: porfolioImage4,
   },
   {
-    title: 'Robot Fouineur',
-    shortDescription: 'Robot autonome de récupération de données environnementales. Le but de ce projet était de concevoir un robot contrôler par application mobile, capable de se déplacer de manière autonome dans des environnements inaccessible tout en collectant des données sur la température et l\'humidité ambiantes à l\'aide de capteurs et d\'une caméra intégrés.',
-    stack: ['2018 | Formation', 'Arduino', 'C++', 'Capteurs Température/Humidité', 'Communication Bluetooth', 'Mit App inventor'],
-    description: `- Projet Arduino de récupération et traitement de données environnementales
-- Robot autonome équipé de capteurs de température et d'humidité
-- Transmission des données du robot Arduino vers application mobile
-- Traitement et stockage des données captées
-- Interface de visualisation des mesures en temps réel
-- Caméra embarquée pour navigation autonome
-- Démonstration vidéo de l'application complète disponible
-- Intégration de données capteurs
-- Travail en équipe`,
-    url: '',
-    image: porfolioImage5,
-    videoUrl: '/video/video-demo.mp4',
+    title: 'Appli École (C)',
+    shortDescription: "Application console de gestion des élèves d'une école primaire, développée en C par équipe. Elle affecte chaque élève à sa classe selon sa date de naissance.",
+    stack: ['2026 | Formation', 'C', 'Makefile', 'Fichiers texte / binaires', 'Travail en équipe'],
+    description: `- Saisie d'un élève et affectation automatique à une classe (CP à CM2) selon sa date de naissance
+- Affichage et modification des informations d'un élève, affichage d'une classe ou de l'école entière
+- Recherche d'un élève par nom et prénom dans l'école ou dans une classe donnée
+- Inscription d'un élève absent de l'école et ouverture de classes
+- Sauvegarde et chargement des données de l'école en fichier texte ou binaire
+- Programme modulaire (école, classe, élève, gestion de fichiers) compilé avec un Makefile
+- Structures de données et menus de navigation conçus en équipe`,
+    buttons: [{label: 'Voir le code', url: 'https://github.com/Emispheres/Appli-Ecole-C'}],
+    image: porfolioImageEcole,
+  },
+  {
+    title: 'Appli Banque (C++)',
+    shortDescription: "Modélisation orientée objet en C++ d'une application bancaire pour employés de banque : clients, comptes courants et comptes d'épargne. Projet de formation resté inachevé.",
+    stack: ['2026 | Formation', 'C++', 'POO', 'Héritage / Polymorphisme', 'Surcharge d\'opérateurs', 'Makefile'],
+    description: `- Hiérarchie de classes : Compte (abstraite), CompteCourant, Epargne, LivretA et PEL
+- Gestion des clients et de leurs comptes, historique des transactions
+- Dépôts, retraits et virements entre comptes
+- Règles métier : découvert autorisé et frais bancaires, taux d'intérêt et plafond du Livret A, versement annuel et durée du PEL
+- Règle des cinq (constructeurs par copie et par déplacement, affectations, destructeur)
+- Surcharge des opérateurs d'entrée / sortie, sauvegarde et chargement de la banque dans un fichier
+- Projet modulaire avec Makefile
+- Seule la partie conception (fichiers d'en-tête) est présente dans le projet`,
+    buttons: [{label: 'Voir le code', url: 'https://github.com/Emispheres/Appli-Banque-CPP'}],
+    image: porfolioImageBanque,
+  },
+  {
+    title: `API Meteo`,
+    shortDescription: 'Site web fait pour consulter la météo partout en france. Ainsi que la fête et les Saints du jour.',
+    stack: ['2026 | Formation', 'HTML', 'CSS', 'JavaScript',],
+    description: `- Intégration de l'API Open-Meteo pour récupérer les données météorologiques en temps réel. 
+    Intégration de l'API Calendrier pour récupérer les fêtes et saints du jour.
+- Projet individuel 
+- Page de contact avec formulaire de contact 
+- JavaScript vanilla`,
+    buttons: [{label: 'Voir le site', url: 'https://emispheres.github.io/SiteMeteo/'}],
+    image: porfolioImage6,
+  },
+  {
+    title: 'Kid Games',
+    shortDescription: "Programme multi-jeux pour jeunes enfants : ardoise magique, exercices de calcul et jeu de questions-réponses. Application de bureau Java Swing développée en équipe.",
+    stack: ['2026 | Formation', 'Java', 'Swing', 'MariaDB', 'JDBC', 'Maven', 'Git / GitLab'],
+    description: `- Interface graphique unique à onglets : Dessin, Calcul, Question et Administration
+- Ardoise magique avec barre d'outils (effacement, choix de la couleur)
+- Calculs générés dynamiquement avec deux niveaux de difficulté (additions, soustractions, multiplications)
+- Questions tirées au hasard dans une base de données MariaDB, réponses acceptées quelle que soit la casse ou les accents
+- Onglet d'administration masqué, accessible par mot de passe, pour ajouter ou modifier des questions
+- Mot de passe administrateur jamais stocké en clair (hachage PBKDF2)
+- Architecture en packages : entités, DAO, connexion à la base, interface graphique
+- Plan de développement et gestion de projet en équipe avec Git et GitLab`,
+    buttons: [{label: 'Voir le code', url: 'https://github.com/Emispheres/KidGames'}],
+    image: porfolioImageKidGames,
+  },
+  {
+    title: 'NosRecettes',
+    shortDescription: 'Site communautaire de recettes de cuisine avec système de vote et de modération. Application web Java (Jakarta EE) développée en équipe, avec base de données MariaDB.',
+    stack: ['2026 | Formation', 'Java', 'Jakarta EE', 'Servlets', 'JSP / JSTL', 'MariaDB', 'Maven', 'Git / GitLab'],
+    description: `- Inscription, connexion et déconnexion avec rôles utilisateur et administrateur
+- Dépôt de recettes (titre, ingrédients, difficulté de 1 à 5, description) et page de détail
+- Votes positifs / négatifs (un vote par recette et par utilisateur, pendant 30 jours) avec score en pourcentage
+- Commentaires, signalement par les visiteurs puis validation ou suppression par l'administrateur
+- Accueil avec le top 3 des 30 derniers jours et les 10 recettes les plus récentes
+- Espace administrateur : gestion des recettes, des commentaires signalés et des comptes (désactivation, réactivation, suppression)
+- Architecture en couches : entités, DAO (DAOFactory), servlets, formulaires avec validation (Hibernate Validator), filtres de connexion et d'encodage UTF-8
+- Mots de passe hachés, accès aux pages protégé par filtre
+- Conception de la base de données (MCD) et de la maquette
+- Travail en équipe avec branches Git sur GitLab`,
+    buttons: [{label: 'Voir le code', url: 'https://github.com/Emispheres/NosRecettes'}],
+    image: porfolioImageRecettes,
   },
 ];
 
