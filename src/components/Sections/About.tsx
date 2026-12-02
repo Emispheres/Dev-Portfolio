@@ -66,7 +66,7 @@ const About: FC = memo(() => {
               </ul>
               <div aria-hidden="true" className="mt-7 flex items-center gap-x-2 text-xs font-medium text-slate-400">
                 <span className="h-px flex-1 bg-white/15" />
-                <span>Développement & curiosité</span>
+                {/*<span>Développement & curiosité</span>*/}
                 <span className="h-px flex-1 bg-white/15" />
               </div>
             </aside>
@@ -81,7 +81,7 @@ const About: FC = memo(() => {
                 <p className="text-xs font-bold uppercase tracking-[0.16em] text-blue-600">Ma façon de travailler</p>
                 <h3 className="mt-1 text-2xl font-bold text-slate-900">Ce qui me caractérise</h3>
               </div>
-              <p className="text-sm text-slate-500">Des qualités que je cultive dans chaque projet.</p>
+              {/*<p className="text-sm text-slate-500">Des qualités que je cultive dans chaque projet.</p>  */}
             </div>
             <ul className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-4">
               {softSkills.map((skill) => (
