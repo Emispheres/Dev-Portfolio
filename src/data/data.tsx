@@ -8,6 +8,7 @@ import porfolioImage4 from '../images/portfolio/DevPortfolio.png';
 import porfolioImage5 from '../images/portfolio/Ron.jpg';
 import porfolioImage6 from '../images/portfolio/Meteo.PNG';
 import porfolioImageRecettes from '../images/portfolio/NosRecettes.jpg';
+import porfolioImageAlliance from '../images/starwars.png';
 // TODO : remplacer ces images temporaires par de vraies captures d'écran
 import porfolioImageKidGames from '../images/portfolio/KidGames.png';
 import porfolioImageEcole from '../images/portfolio/portfolio-7.jpg';
@@ -345,6 +346,21 @@ export const portfolioItems: PortfolioItem[] = [
 - Travail en équipe avec branches Git sur GitLab`,
     buttons: [{label: 'Voir le code', url: 'https://github.com/Emispheres/NosRecettes'}],
     image: porfolioImageRecettes,
+  },
+  {
+    title: 'Alliance Rebelle',
+    shortDescription: "Projet de formation en équipe, sur le thème de Star Wars : une application web pour gérer les pilotes, les vaisseaux et les missions d'une armée imaginaire (l'Alliance rebelle). Développée en Java avec Spring Boot.",
+    stack: ['2026 | Formation', 'Java 21', 'Spring Boot', 'Spring MVC', 'Thymeleaf', 'Spring Data JPA', 'MariaDB', 'Docker', 'Maven', 'JUnit', 'Git / GitLab'],
+    description: `- Le sujet : remplacer les tableaux de suivi papier d'une organisation par une application web (inscriptions, flotte, missions)
+- Fiches des pilotes : inscription, état de santé, heures de vol, et promotion automatique selon l'expérience acquise
+- Gestion des vaisseaux : ajout, modèles, et état (opérationnel, en réparation ou détruit)
+- Création d'une mission : on choisit un équipage et des vaisseaux, mais seuls ceux qui sont disponibles peuvent être sélectionnés
+- Fin de mission : enregistrement du résultat, des heures de vol et de l'état des pilotes et des vaisseaux
+- Formulaires avec contrôle des données saisies et messages d'erreur clairs
+- Base de données MariaDB lancée avec Docker, avec une base locale plus légère pour développer
+- Tests automatisés sur les règles de gestion
+- Travail à 3 avec Git et GitLab`,
+    image: porfolioImageAlliance,
   },
 ];
 
